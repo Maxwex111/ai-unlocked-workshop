@@ -4,8 +4,8 @@
 (function () {
   "use strict";
 
-  // Empfänger der Workshop-Anfragen (Platzhalter aus dem Design)
-  var REQUEST_EMAIL = "hello@revo3.ai";
+  // Empfänger der Workshop-Anfragen
+  var REQUEST_EMAIL = "office@revo3.ai";
 
   // ---------- Nav: Glas-Hintergrund ab 40px Scroll ----------
   var nav = document.getElementById("nav");

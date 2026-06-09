@@ -697,6 +697,22 @@ select option { color: #fff; background: #0A0A0A; }
   font-size: 13px; letter-spacing: 0.04em; color: rgba(255,255,255,0.55); padding: 0;
 }
 
+/* ---------- Legal-Seite (Impressum) ---------- */
+.legalpage { background: #000; min-height: 70vh; padding-top: 140px; }
+.legalpage__back { display: flex; width: max-content; margin-bottom: 44px; }
+.legalpage__h1 { margin: 0 0 36px; }
+.legalpage__text { max-width: 720px; }
+.legalpage__text p {
+  font-family: var(--font-primary); font-size: 17px;
+  color: rgba(255,255,255,0.78); line-height: 1.6; margin: 0 0 18px;
+}
+.legalpage__text a {
+  color: #fff; text-decoration: underline;
+  text-decoration-color: rgba(0,206,148,0.6); text-underline-offset: 3px;
+  transition: color .2s ease;
+}
+.legalpage__text a:hover { color: var(--primary); }
+
 /* ---------- Footer ---------- */
 .footer { background: #000; padding: 0 var(--gutter); }
 .footer__inner {

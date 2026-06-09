@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum — AI Unlocked · revo³ Workshop</title>
+<meta name="description" content="Impressum der AI-Unlocked-Workshop-Landingpage von revo³ (Wexplore Productions GmbH, Linz).">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://maxwex111.github.io/ai-unlocked-workshop/impressum.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav__bar">
+    <a href="index.html" class="nav__brand">
+      <img src="assets/img/logo-white.svg" alt="revo3">
+      <span class="nav-tag">AI Workshop</span>
+    </a>
+    <a class="cta" href="index.html#anfrage"><span>Workshop anfragen</span></a>
+    <div class="nav__hairline" aria-hidden="true"></div>
+  </div>
+</nav>
+
+<section class="section legalpage">
+  <div class="section__inner">
+    <a class="ghostlink legalpage__back" href="index.html">
+      Zurück zur Startseite
+      <span class="ghostlink__circle">
+        <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </a>
+    <div class="eyebrow">Rechtliches</div>
+    <h1 class="sec-h2 legalpage__h1">Impressum</h1>
+    <div class="legalpage__text">
+      <p>Für den Inhalt verantwortlich (gemäß §5 E-Commerce Gesetz/Offenlegung gem. §25 Mediengesetz):</p>
+      <p>Wexplore Productions GmbH<br>Klammstraße 3 / Top 1<br>4020 Linz</p>
+      <p>UID: ATU74622125</p>
+      <p>E-Mail: <a href="mailto:office@wexplore.at">office@wexplore.at</a><br>Web: <a href="https://www.wexplore.at" target="_blank" rel="noreferrer">www.wexplore.at</a></p>
+      <p>Unternehmensgegenstand: Herausgabe und Betrieb von on- und offline Medien</p>
+      <p>Firmensitz: Linz<br>Firmenbuchnummer: FN 517691 k<br>Firmengericht: Landesgericht Linz</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <img src="assets/img/logo-white.svg" alt="revo3">
+      <span>AI Workshop · Linz</span>
+    </div>
+    <ul class="footer__links">
+      <li><a href="impressum.html">Impressum</a></li>
+      <li class="footer__social">
+        <a href="https://www.instagram.com/revo3.ai/" target="_blank" rel="noreferrer" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="Instagram"></a>
+      </li>
+    </ul>
+  </div>
+  <div class="footer__bottom">
+    <p class="footer__copy">© <span id="year">2026</span> revo<sup>3</sup> · Austria's first AI film production.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var nav = document.getElementById("nav");
+    function onScroll() { nav.classList.toggle("scrolled", window.scrollY > 40); }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    document.getElementById("year").textContent = new Date().getFullYear();
+  })();
+</script>
+</body>
+</html>
