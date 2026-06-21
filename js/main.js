@@ -1,5 +1,5 @@
 /* ============================================================
-   AI Unlocked — revo³ Workshop Landingpage
+   AI Content Unlocked — revo³ Workshop Landingpage
    ============================================================ */
 (function () {
   "use strict";
@@ -166,7 +166,7 @@
       d.message || "(keine)",
     ].join("\n");
     var href = "mailto:" + REQUEST_EMAIL +
-      "?subject=" + encodeURIComponent("Workshop-Anfrage: AI Unlocked · " + d.company) +
+      "?subject=" + encodeURIComponent("Workshop-Anfrage: AI Content Unlocked · " + d.company) +
       "&body=" + encodeURIComponent(body);
     window.location.href = href;
     form.hidden = true;

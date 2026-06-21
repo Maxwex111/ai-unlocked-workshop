@@ -1,6 +1,6 @@
-# AI Unlocked — revo³ Workshop Landingpage
+# AI Content Unlocked — revo³ Workshop Landingpage
 
-Statische Landingpage für den halbtägigen AI-Workshop „AI Unlocked" von revo³.
+Statische Landingpage für den halbtägigen AI-Workshop „AI Content Unlocked" von revo³.
 Gehostet über GitHub Pages, kein Build-Schritt nötig — einfach pushen.
 
 ## Struktur

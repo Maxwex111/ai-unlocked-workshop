@@ -1,5 +1,5 @@
 /* ============================================================
-   AI Unlocked — revo³ Workshop Landingpage
+   AI Content Unlocked — revo³ Workshop Landingpage
    Design tokens: revo3 design system (colors_and_type.css)
    ============================================================ */
 
@@ -189,27 +189,38 @@ select option { color: #fff; background: #0A0A0A; }
   padding: 0 var(--gutter) 7vh;
   overflow: hidden; isolation: isolate; background: #000;
 }
-.hero__marquee {
-  position: absolute; right: -14%; top: -8%; width: 85%; height: 120%;
-  z-index: -2; display: flex; overflow: hidden; opacity: 0.85;
-  transform: rotate(-30deg) rotateX(24deg) rotateY(22deg) skewX(8deg) skewY(10deg);
-  mask-image: radial-gradient(120% 90% at 70% 40%, #000 35%, transparent 78%);
-  -webkit-mask-image: radial-gradient(120% 90% at 70% 40%, #000 35%, transparent 78%);
+/* Hero-Referenzen als vertikale, gegenläufige Video-Wall (3 Spalten) */
+.hero__wall {
+  position: absolute; top: 0; bottom: 0; right: 0; width: 52%;
+  z-index: -2; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+  padding-right: var(--gutter);
+  -webkit-mask-image:
+    linear-gradient(0deg, transparent 0%, #000 15%, #000 85%, transparent 100%),
+    linear-gradient(90deg, transparent 0%, #000 34%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(0deg, transparent 0%, #000 15%, #000 85%, transparent 100%),
+    linear-gradient(90deg, transparent 0%, #000 34%);
+  mask-composite: intersect;
 }
-.hero__track { display: flex; align-items: center; animation: r3marq 38s linear infinite; }
-.hero__track > div { padding: 0.7em 0.7em 0.7em 0; }
-.hero__track img {
-  display: block; height: 42vh; aspect-ratio: 2 / 3; width: auto;
-  object-fit: cover; border-radius: 26px; border: 1px solid #2c2c2c;
+.hero__wall-col { overflow: hidden; }
+.hero__wall-track { display: flex; flex-direction: column; will-change: transform; }
+.hero__wall-col:nth-child(1) .hero__wall-track { animation: r3wall 34s linear infinite; }
+.hero__wall-col:nth-child(2) .hero__wall-track { animation: r3wall 42s linear infinite reverse; }
+.hero__wall-col:nth-child(3) .hero__wall-track { animation: r3wall 38s linear infinite; }
+.hero__wall-track img {
+  display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover;
+  margin-bottom: 18px; border-radius: 18px; border: 1px solid rgba(255,255,255,0.10);
   background: linear-gradient(135deg, #13302a 0%, #050807 62%);
 }
+@keyframes r3wall { to { transform: translateY(-50%); } }
 .hero__wash {
   position: absolute; left: -12%; bottom: -18%; width: 55%;
   z-index: -1; opacity: 0.5; pointer-events: none;
 }
 .hero__fade-x {
   position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(90deg, #000 24%, rgba(0,0,0,0.55) 52%, transparent 78%);
+  background: linear-gradient(90deg, #000 27%, rgba(0,0,0,0.7) 55%, rgba(0,0,0,0.46) 76%, rgba(0,0,0,0.34) 100%);
 }
 .hero__fade-y {
   position: absolute; inset: 0; z-index: -1;
@@ -221,6 +232,7 @@ select option { color: #fff; background: #0A0A0A; }
   font-family: var(--font-primary); font-weight: 500; color: #fff;
   font-size: clamp(56px, 9vw, 132px); line-height: 0.98;
   letter-spacing: -0.02em; margin: 0 0 8px;
+  text-shadow: 0 2px 18px rgba(0,0,0,0.72), 0 1px 3px rgba(0,0,0,0.6);
 }
 .hero-sub {
   font-family: var(--font-mono); text-transform: uppercase;
@@ -858,6 +870,8 @@ select option { color: #fff; background: #0A0A0A; }
   .ghost-word { display: none; }
   .sticky-cta { display: flex !important; }
   body { padding-bottom: 72px; }
+  .hero__wall { width: 100%; opacity: 0.4; }
+  .hero__fade-y { background: linear-gradient(0deg, #000 26%, rgba(0,0,0,0.62) 56%, transparent 92%); }
 }
 @media (max-width: 560px) {
   .nav-tag { display: none; }
