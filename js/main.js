@@ -50,11 +50,11 @@
     });
   });
 
-  // ---------- Countdown bis 15. Juli, 23:59:59 ----------
+  // ---------- Countdown bis 30. Juli, 23:59:59 ----------
   function offerDeadline() {
     var n = new Date();
-    var d = new Date(n.getFullYear(), 6, 15, 23, 59, 59); // 15.07.
-    if (d < n) d = new Date(n.getFullYear() + 1, 6, 15, 23, 59, 59);
+    var d = new Date(n.getFullYear(), 6, 30, 23, 59, 59); // 30.07.
+    if (d < n) d = new Date(n.getFullYear() + 1, 6, 30, 23, 59, 59);
     return d;
   }
   var deadline = offerDeadline();

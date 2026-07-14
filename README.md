@@ -16,7 +16,7 @@ Gehostet über GitHub Pages, kein Build-Schritt nötig — einfach pushen.
 | Was | Wo |
 |---|---|
 | Empfänger-E-Mail der Anfragen | `js/main.js` → `REQUEST_EMAIL` (aktuell `office@revo3.ai`) |
-| Frühbucher-Deadline (Countdown) | `js/main.js` → `offerDeadline()` (aktuell 15.07., 23:59) |
+| Frühbucher-Deadline (Countdown) | `js/main.js` → `offerDeadline()` (aktuell 30.07., 23:59) |
 | Angebots-Texte (Band + Pop-up) | `index.html` → Sektionen „Offer-Band" und „Offer-Modal" |
 | Workshop-Inhalte / Agenda | `index.html` → Sektion „Ablauf / Agenda" |
 
