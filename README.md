@@ -6,7 +6,7 @@ Gehostet über GitHub Pages, kein Build-Schritt nötig — einfach pushen.
 ## Struktur
 
 - `index.html` — die komplette Seite (alle Sektionen)
-- `impressum.html` — Impressum (Wexplore Productions GmbH, übernommen von revo3.ai)
+- `impressum.html` — Impressum (revo3 GmbH, FN 532144 s, Linz)
 - `css/style.css` — Styles inkl. revo³ Design-Tokens (Farben, Typo, Radii)
 - `js/main.js` — Interaktivität: Nav, FAQ-Accordion, Countdown, Angebots-Pop-up, Anfrageformular
 - `assets/` — Fonts (Rethink Sans, Roboto Mono), Bilder, Icons
