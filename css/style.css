@@ -873,6 +873,7 @@ select option { color: #fff; background: #0A0A0A; }
   .agenda-callout { margin-left: 0 !important; }
   .ghost-word { display: none; }
   .sticky-cta { display: flex !important; }
+  .sticky-cta .cta { flex: none; }
   body { padding-bottom: 72px; }
   .hero__wall { width: 100%; opacity: 0.4; }
   .hero__fade-y { background: linear-gradient(0deg, #000 26%, rgba(0,0,0,0.62) 56%, transparent 92%); }
@@ -881,6 +882,13 @@ select option { color: #fff; background: #0A0A0A; }
   .nav-tag { display: none; }
   .hero-h1 { font-size: clamp(48px, 17vw, 80px) !important; }
   .outcomes-grid { gap: 16px !important; }
+  .sticky-cta { gap: 12px; }
+  .sticky-cta__txt { min-width: 0; }
+  .sticky-cta__title { font-size: 14px; }
+  .sticky-cta__sub { font-size: 10px; letter-spacing: 0.03em; }
+  .sticky-cta__title, .sticky-cta__sub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sticky-cta .cta { font-size: 12px; padding: 13px 38px 13px 18px; }
+  .sticky-cta .cta::after { right: 17px; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; scroll-behavior: auto !important; }
